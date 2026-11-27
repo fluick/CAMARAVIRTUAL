@@ -14,6 +14,7 @@ import de.robv.android.xposed.XposedBridge
 import de.robv.android.xposed.XposedHelpers
 import java.io.ByteArrayOutputStream
 import java.io.File
+import android.graphics.SurfaceTexture
 
 /**
  * Módulo Xposed principal de VirtualCam.
