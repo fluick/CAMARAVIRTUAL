@@ -30,7 +30,7 @@ import java.io.File
 import java.io.FileOutputStream
 import org.json.JSONArray
 import org.json.JSONObject
-import android.widget.ImageView
+
 
 /**
  * App configuradora de VirtualCam.
