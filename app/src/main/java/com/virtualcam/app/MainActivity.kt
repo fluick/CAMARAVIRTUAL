@@ -125,7 +125,7 @@ class MainActivity : Activity() {
             setBackgroundColor(Color.BLACK)
             minimumHeight = dp(200)
         }
-        previewImage = android.widget.ImageView(this).apply { adjustmentViewBounds = true }   
+        previewImage = android.widget.ImageView(this)  
         previewContainer.addView(previewImage, FrameLayout.LayoutParams(
             ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT, Gravity.CENTER))
         root.addView(previewContainer)
