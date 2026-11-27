@@ -1,12 +1,8 @@
 // Stub de la API de Xposed: solo definiciones de clases para compilar.
 // En tiempo de ejecución LSPosed/LSPatch reemplazan estas clases por las reales.
-apply plugin: 'java-library'
+apply plugin: 'com.android.library'
 
-java {
-    sourceCompatibility = JavaVersion.VERSION_17
-    targetCompatibility = JavaVersion.VERSION_17
-}
-
-repositories {
-    mavenCentral()
-}
+android {
+    namespace 'de.robv.android.xposed'
+    compileSdk 34
+}   
